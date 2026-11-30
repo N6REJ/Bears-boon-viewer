@@ -40,22 +40,22 @@ Charts are generated on the first run. Customize them freely; only the data tabl
 
 | Metric | Value |
 |---|---|
-| Total | 331 |
-| Day | 0 |
-| Week | 1 |
-| Month | 83 |
-| Year | 331 (partial) |
+| Total | 332 |
+| Day | 1 |
+| Week | 0 |
+| Month | 84 |
+| Year | 332 (partial) |
 
 | Field | Value |
 |---|---|
 | Repository | `N6REJ/Bears-boon-viewer` |
 | CurseForge mod id | `1753628` |
 | Update mode | daily |
-| Period | week `2026-W48`, month `Nov 2026`, year `2026` |
+| Period | week `2026-W49`, month `Nov 2026`, year `2026` |
 | Window | 365 days |
-| Snapshots | 41 |
+| Snapshots | 42 |
 | Partial | year |
-| Generated at | `2026-11-29T12:43:02.314Z` |
+| Generated at | `2026-11-30T14:39:10.748Z` |
 
 Source data: [`stats/downloads.json`](https://raw.githubusercontent.com/N6REJ/Bears-boon-viewer/main/stats/downloads.json)
 
