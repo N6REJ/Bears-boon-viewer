@@ -3,7 +3,7 @@
   "owner": "N6REJ",
   "repo": "Bears-boon-viewer",
   "visibility": "public",
-  "generatedAt": "2026-12-01T21:59:52.639Z",
+  "generatedAt": "2026-12-03T03:14:18.578Z",
   "stats": {
     "total": 332,
     "day": 0,
@@ -12,16 +12,16 @@
     "year": 332
   },
   "partial": {
-    "day": false,
+    "day": true,
     "week": false,
     "month": false,
     "year": true
   },
   "periods": {
     "day": {
-      "start": "2026-12-01",
-      "end": "2026-12-01",
-      "label": "2026-12-01"
+      "start": "2026-12-03",
+      "end": "2026-12-03",
+      "label": "2026-12-03"
     },
     "week": {
       "start": "2026-11-30",
@@ -41,9 +41,9 @@
   },
   "snapshots": {
     "windowDays": 365,
-    "count": 43,
+    "count": 44,
     "firstDate": "2026-10-20",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-03",
     "series": {
       "2026-10-20": 0,
       "2026-10-21": 39,
@@ -87,7 +87,8 @@
       "2026-11-28": 331,
       "2026-11-29": 331,
       "2026-11-30": 332,
-      "2026-12-01": 332
+      "2026-12-01": 332,
+      "2026-12-03": 332
     }
   },
   "profile": {
