@@ -53,9 +53,9 @@ Charts are generated on the first run. Customize them freely; only the data tabl
 | Update mode | daily |
 | Period | week `2026-W49`, month `Dec 2026`, year `2026` |
 | Window | 365 days |
-| Snapshots | 46 |
+| Snapshots | 47 |
 | Partial | year |
-| Generated at | `2026-12-05T12:42:58.429Z` |
+| Generated at | `2026-12-06T12:41:57.954Z` |
 
 Source data: [`stats/downloads.json`](https://raw.githubusercontent.com/N6REJ/Bears-boon-viewer/main/stats/downloads.json)
 
