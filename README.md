@@ -80,3 +80,9 @@ Install the addon into your World of Warcraft `Interface/AddOns` directory, or u
 ## Demo
 
 [Demo](https://www.youtube.com/watch?v=K592afad2jY)
+
+## Support
+
+If you enjoy this addon, you can support development with a donation:
+
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-blue?logo=paypal)](https://www.paypal.me/BearLeeAble)
