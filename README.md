@@ -6,7 +6,6 @@
 [![GitHub release](https://img.shields.io/github/release/N6REJ/Bears-boon-viewer.svg)](https://GitHub.com/N6REJ/Bears-boon-viewer/releases/)
 
 ![Supports](https://img.shields.io/badge/Supports-Retail-0B68D7)
-![Ready for](https://img.shields.io/badge/Ready_for-Retail-darkgreen)
 [![curse](https://img.shields.io/badge/Curseforge_Project_ID:-1753628-purple)](https://www.curseforge.com/wow/addons/bears-boon-viewer)
 
 Bears Boon Viewer makes the active boon values easier to see, with customizable text designed to support readability and accessibility. It also tracks boons by marking the Mislaid Curiosity chests that hold them on your minimap and world map while you're in a Delve or Labyrinth.
